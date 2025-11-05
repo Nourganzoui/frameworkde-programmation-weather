@@ -1,0 +1,50 @@
+.weather-card {
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    padding: 16px;
+    width: 250px;
+    text-align: center;
+    margin: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    transition: transform 0.2s, box-shadow 0.2s;
+    background: white;
+    font-family: Arial, sans-serif;
+    display: inline-block;
+}
+
+.weather-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+}
+
+.weather-card h3 {
+    margin: 0 0 8px 0;
+    font-size: 1.2rem;
+    color: #2563eb; /* More modern blue */
+    font-weight: 600;
+}
+
+.weather-card p {
+    margin: 4px 0;
+    font-size: 1rem;
+    color: #4b5563; /* Better contrast */
+}
+
+.weather-card img {
+    width: 80px; /* More appropriate for weather icons */
+    height: 80px;
+    margin: 8px auto;
+    display: block;
+}
+
+/* Optional: Add temperature styling */
+.temperature {
+    font-size: 2rem;
+    font-weight: bold;
+    color: #1f2937;
+}
+
+.weather-condition {
+    color: #6b7280;
+    font-style: italic;
+}

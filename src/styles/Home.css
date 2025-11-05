@@ -1,0 +1,29 @@
+.home-page {
+  text-align: center;
+  padding: 40px;
+  color: #333;
+}
+
+.home-page h1 {
+  font-size: 2.5rem;
+  color: #0078D7;
+  margin-bottom: 20px;
+}
+
+.home-page p {
+  font-size: 1.2rem;
+  line-height: 1.6;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.home-image {
+  margin-top: 30px;
+}
+
+.home-image img {
+  width: 60%;
+  max-width: 500px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}

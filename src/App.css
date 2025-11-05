@@ -1,0 +1,147 @@
+.App {
+  text-align: center;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+  transition: transform 0.3s ease;
+}
+
+/* Reduced motion preference */
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+  
+  .App-logo:hover {
+    animation-duration: 5s; /* Speed up on hover */
+  }
+}
+
+/* For users who prefer reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  .App-logo {
+    animation: none;
+  }
+}
+
+.App-header {
+  background: linear-gradient(135deg, #282c34 0%, #1a1e24 100%);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.App-header h1 {
+  margin: 20px 0;
+  font-weight: 600;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.App-link {
+  color: #61dafb;
+  text-decoration: none;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  border: 2px solid #61dafb;
+  padding: 12px 24px;
+  border-radius: 8px;
+  margin-top: 20px;
+  display: inline-block;
+}
+
+.App-link:hover {
+  background-color: #61dafb;
+  color: #282c34;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(97, 218, 251, 0.3);
+}
+
+.App-content {
+  flex: 1;
+  padding: 40px 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+/* Loading state */
+.App-loading {
+  opacity: 0.7;
+  pointer-events: none;
+}
+
+/* Error state */
+.App-error {
+  background-color: #ff4757;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 5px;
+  margin: 10px 0;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Pulse animation for loading states */
+@keyframes App-pulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.7;
+  }
+}
+
+.App-loading .App-logo {
+  animation: App-pulse 1.5s ease-in-out infinite;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .App-header {
+    padding: 10px;
+    min-height: 50vh;
+  }
+  
+  .App-logo {
+    height: 30vmin;
+  }
+  
+  .App-link {
+    padding: 10px 20px;
+    font-size: 0.9em;
+  }
+}
+
+/* Dark mode support */
+@media (prefers-color-scheme: dark) {
+  .App {
+    background-color: #1a1a1a;
+  }
+}
+
+/* High contrast mode */
+@media (prefers-contrast: high) {
+  .App-link {
+    border-width: 3px;
+    font-weight: bold;
+  }
+}
